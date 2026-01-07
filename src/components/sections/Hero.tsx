@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { ChevronRight } from "lucide-react";
+import { Link as ScrollLink } from "react-scroll";
 import logo from "../../assets/Logo Image.png";
 
 interface HeroProps {
@@ -61,19 +62,24 @@ export const Hero: React.FC<HeroProps> = ({ id }) => (
 
           {/* Actions */}
           <div className="flex flex-col sm:flex-row gap-4 sm:gap-5 justify-center md:justify-start">
-            <a
-              href="#vision"
-              className="bg-white text-black px-8 sm:px-10 py-3 sm:py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-saffron hover:text-white transition"
+            <ScrollLink
+              to="vision"
+              smooth={true}
+              duration={600}
+              offset={-80}
+              className="cursor-pointer bg-white text-black px-8 sm:px-10 py-3 sm:py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-saffron hover:text-white transition"
             >
               Project Vision <ChevronRight size={20} />
-            </a>
-
-            <a
-              href="#mentors"
-              className="border border-white/15 bg-white/5 px-8 sm:px-10 py-3 sm:py-4 rounded-xl font-bold text-white hover:bg-white/10 transition"
+            </ScrollLink>
+            <ScrollLink
+              to="mentors"
+              smooth={true}
+              duration={600}
+              offset={-80}
+              className="cursor-pointer border border-white/15 bg-white/5 px-8 sm:px-10 py-3 sm:py-4 rounded-xl font-bold text-white hover:bg-white/10 transition"
             >
-              Guidance & Partnerships
-            </a>
+              Guidance & Support
+            </ScrollLink>
           </div>
         </motion.div>
       </div>
