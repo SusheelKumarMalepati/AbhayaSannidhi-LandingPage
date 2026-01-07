@@ -32,16 +32,6 @@ export const TermsOfService = () => (
           <strong>Governing Law:</strong> Laws of India.
         </li>
       </ul>
-
-      <p className="text-gray-300">
-        Contact:{" "}
-        <a
-          className="text-saffron underline"
-          href="mailto:collaboration@abhayasannidhi.org"
-        >
-          collaboration@abhayasannidhi.org
-        </a>
-      </p>
     </div>
   </section>
 );

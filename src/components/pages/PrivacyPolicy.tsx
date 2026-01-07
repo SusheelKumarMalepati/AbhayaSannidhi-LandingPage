@@ -30,17 +30,6 @@ export const PrivacyPolicy = () => (
           personal info.
         </li>
       </ul>
-
-      <p className="text-gray-300">
-        For any privacy-related concerns, contact us at{" "}
-        <a
-          className="text-saffron underline"
-          href="mailto:collaboration@abhayasannidhi.org"
-        >
-          collaboration@abhayasannidhi.org
-        </a>
-        .
-      </p>
     </div>
   </section>
 );
