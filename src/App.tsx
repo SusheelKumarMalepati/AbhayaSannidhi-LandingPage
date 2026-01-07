@@ -19,7 +19,7 @@ function App() {
         <Route
           path="/"
           element={
-            <div className="bg-obsidian min-h-screen text-white">
+            <div className="bg-obsidian min-h-screen text-white overflow-hidden">
               <Navbar />
               <Hero />
               <Problem id="vision" />
