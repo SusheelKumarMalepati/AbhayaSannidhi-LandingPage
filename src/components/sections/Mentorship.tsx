@@ -12,7 +12,7 @@ export const Mentorship: React.FC<MentorshipProps> = ({ id }) => {
     >
       <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
         {/* LEFT CONTENT */}
-        <div>
+        <div className="max-sm:w-[90vw]">
           <SectionHeading
             title="Professional Guidance & Advisory Support"
             subtitle="Seeking experienced leaders to guide a national public safety initiative."
@@ -40,7 +40,7 @@ export const Mentorship: React.FC<MentorshipProps> = ({ id }) => {
         </div>
 
         {/* RIGHT CARD */}
-        <div className="bg-gray-50 p-10 rounded-3xl border border-gray-100 shadow-xl">
+        <div className="bg-gray-50 p-10 rounded-3xl border border-gray-100 shadow-xl max-sm:p-0">
           <h3 className="text-2xl font-bold mb-4">
             Interested in Guiding This Initiative?
           </h3>
