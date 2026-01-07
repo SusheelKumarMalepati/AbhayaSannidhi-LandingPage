@@ -22,12 +22,12 @@ export const Hero: React.FC<HeroProps> = ({ id }) => (
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.7, ease: "easeOut" }}
-          className="flex justify-center md:justify-start w-full md:w-1/4"
+          className="flex justify-center md:justify-start w-full md:w-2/5"
         >
           <img
             src={logo}
             alt="Abhaya Sannidhi SOS Logo"
-            className="w-32 sm:w-36 md:w-44 lg:w-48 drop-shadow-[0_0_32px_rgba(255,140,0,0.25)] select-none"
+            className="w-32 sm:w-36 md:w-44 lg:w-full drop-shadow-[0_0_32px_rgba(255,140,0,0.25)] select-none"
           />
         </motion.div>
 
@@ -36,10 +36,11 @@ export const Hero: React.FC<HeroProps> = ({ id }) => (
           initial={{ opacity: 0, x: 18 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.7, ease: "easeOut" }}
-          className="flex flex-col justify-center text-center md:text-left w-full md:w-3/4"
+          className="flex flex-col justify-center text-center md:text-left w-full md:w-3/5 lg:ml-16"
         >
           {/* Title */}
-          <h1 className="font-playfair font-bold mb-4 leading-tight">
+          <br />
+          <h1 className="font-playfair font-bold mb-4  leading-tight">
             <span className="block text-4xl sm:text-5xl md:text-6xl lg:text-7xl">
               Abhaya&nbsp;Sannidhi
             </span>
