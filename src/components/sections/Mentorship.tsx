@@ -55,7 +55,7 @@ export const Mentorship: React.FC<MentorshipProps> = ({ id }) => {
             href={`mailto:susheelmalepati2004@gmail.com?subject=Advisory Support – Abhaya Sannidhi SOS`}
             className="block text-center w-full bg-black text-white py-4 rounded-xl font-bold hover:bg-saffron transition"
           >
-            Contact Core Team via Email(susheelmalepati2004@gmail.com)
+            Contact Core Team via Email.
           </a>
         </div>
       </div>
