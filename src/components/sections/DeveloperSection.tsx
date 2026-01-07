@@ -54,7 +54,7 @@ export const DeveloperSection: React.FC<SectionProps> = ({ id }) => (
               AI & Systems Intelligence
             </h5>
             <p className="text-xs text-gray-400 font-mono">
-              Python · Analytics · Future AI Phases
+              Python / Analytics / Future AI Phases
             </p>
           </div>
         </div>
@@ -66,7 +66,7 @@ export const DeveloperSection: React.FC<SectionProps> = ({ id }) => (
           hover:text-saffron transition font-inter font-medium"
         >
           <Mail className="w-5 h-5" />
-          susheelmalepati2004@gmail.com
+          Contact Team to contribute 
         </a>
       </div>
     </div>
