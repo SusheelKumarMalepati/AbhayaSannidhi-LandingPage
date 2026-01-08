@@ -27,8 +27,8 @@ function App() {
               <Features id="features" />
               <DeveloperSection id="development" />
               <Mentorship id="mentors" />
-              <CivicAdoption id="adoption" />
-              <Investment id="invest" />
+              {/* <CivicAdoption id="adoption" /> */}
+              {/* <Investment id="invest" /> */}
               <Footer />
             </div>
           }

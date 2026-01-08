@@ -9,8 +9,8 @@ export const Navbar = () => {
     { label: "Vision", to: "vision" },
     { label: "Contribute", to: "development" },
     { label: "Mentorship", to: "mentors" },
-    { label: "Collaboration", to: "adoption" },
-    { label: "Invest", to: "invest" },
+    // { label: "Collaboration", to: "adoption" },
+    // { label: "Invest", to: "invest" },
   ];
 
   return (
