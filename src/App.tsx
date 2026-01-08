@@ -25,7 +25,7 @@ function App() {
               <Problem id="vision" />
               <Solution id="solution" />
               <Features id="features" />
-              <DeveloperSection id="development" />
+              {/* <DeveloperSection id="development" /> */}
               <Mentorship id="mentors" />
               {/* <CivicAdoption id="adoption" /> */}
               {/* <Investment id="invest" /> */}
