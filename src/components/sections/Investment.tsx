@@ -56,7 +56,7 @@ export const Investment: React.FC<InvestmentProps> = ({ id }) => (
 
       {/* CTA Button with Mailto + Subject + Body */}
       <a
-        href={`mailto:susheelmalepati2004@gmail.com?subject=Abhaya%20Sannidhi%20Strategic%20Discussion&body=Dear%20Team%2C%0D%0A%0D%0AI%20am%20interested%20in%20exploring%20strategic%20partnership%20opportunities%20with%20Abhaya%20Sannidhi%20SOS.%20Please%20share%20more%20details%20about%20collaboration.%0D%0A%0D%0AThank%20you.`}
+        href={`mailto:susheelmalepati2004@gmail.com?subject=Abhaya%20Sannidhi%20Strategic%20Discussion`}
         className="inline-block bg-black text-white px-14 py-5 rounded-2xl font-black uppercase tracking-widest shadow-2xl hover:bg-saffron hover:text-white transition transform hover:scale-105"
       >
         Initiate Strategic Discussion
