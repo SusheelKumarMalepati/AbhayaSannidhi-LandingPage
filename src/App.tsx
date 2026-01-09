@@ -25,10 +25,11 @@ function App() {
               <Problem id="vision" />
               <Solution id="solution" />
               <Features id="features" />
+              <Investment id="invest" />
               {/* <DeveloperSection id="development" /> */}
               <Mentorship id="mentors" />
               {/* <CivicAdoption id="adoption" /> */}
-              <Investment id="invest" />
+
               <Footer />
             </div>
           }
