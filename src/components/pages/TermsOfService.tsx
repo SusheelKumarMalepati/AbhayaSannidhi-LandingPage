@@ -28,9 +28,6 @@ export const TermsOfService = () => (
           features, or policies anytime. Users will be notified of major
           changes.
         </li>
-        <li>
-          <strong>Governing Law:</strong> Laws of India.
-        </li>
       </ul>
     </div>
   </section>
