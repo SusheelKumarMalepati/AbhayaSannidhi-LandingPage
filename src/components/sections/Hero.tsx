@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ChevronRight } from "lucide-react";
+import { ChevronRight, ExternalLink } from "lucide-react";
 import { Link as ScrollLink } from "react-scroll";
 import logo from "../../assets/Logo Image.png";
 
@@ -16,7 +16,7 @@ export const Hero: React.FC<HeroProps> = ({ id }) => (
     <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[80%] max-w-[880px] h-[480px] bg-saffron/10 rounded-full blur-[140px] pointer-events-none" />
 
     <div className="relative z-10 max-w-7xl mx-auto px-6 w-full">
-      <div className="flex flex-col md:flex-row items-center md:items-start gap-10 md:gap-16">
+      <div className="flex flex-col md:flex-row items-center justify-center gap-10 md:gap-16">
         {/* Logo */}
         <motion.div
           initial={{ opacity: 0, x: -20 }}
@@ -81,6 +81,62 @@ export const Hero: React.FC<HeroProps> = ({ id }) => (
             >
               Guidance & Support
             </ScrollLink>
+          </div>
+
+          {/* PoC Demo & Credentials Container */}
+          <div className="mt-8 p-5 rounded-2xl border border-saffron/20 bg-saffron/5 backdrop-blur-md w-full max-w-2xl mx-auto md:mx-0 text-left">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <h4 className="text-sm font-semibold text-saffron tracking-wider uppercase mb-1">
+                  Live Proof of Concept
+                </h4>
+                <p className="text-xs text-white/60 font-inter">
+                  Explore the interactive SOS dashboard & application demo.
+                </p>
+              </div>
+              <a
+                href="https://abhayasannidhi-sos.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 bg-saffron hover:bg-saffron-light text-white font-bold px-5 py-2.5 rounded-xl transition-all shadow-[0_0_15px_rgba(249,115,22,0.3)] hover:shadow-[0_0_20px_rgba(249,115,22,0.5)] text-sm whitespace-nowrap"
+              >
+                Try PoC Demo <ExternalLink size={16} />
+              </a>
+            </div>
+            
+            {/* Demo Credentials */}
+            <div className="mt-4 pt-3 border-t border-white/5 flex flex-col gap-2 text-xs font-inter">
+              <span className="text-white/40 font-medium">Demo Credentials:</span>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-white/80">
+                <div className="bg-white/5 p-2.5 rounded-lg border border-white/5">
+                  <div className="text-[10px] text-white/40 uppercase font-bold tracking-wider">Super Admin</div>
+                  <div className="mt-1">
+                    <span className="text-white/40">User:</span> <code className="text-saffron">superAdmin</code>
+                  </div>
+                  <div>
+                    <span className="text-white/40">Pass:</span> <code className="text-saffron">abhayasannidhi</code>
+                  </div>
+                </div>
+                <div className="bg-white/5 p-2.5 rounded-lg border border-white/5">
+                  <div className="text-[10px] text-white/40 uppercase font-bold tracking-wider">Admin</div>
+                  <div className="mt-1">
+                    <span className="text-white/40">User:</span> <code className="text-saffron">Admin</code>
+                  </div>
+                  <div>
+                    <span className="text-white/40">Pass:</span> <code className="text-saffron">adminsos</code>
+                  </div>
+                </div>
+                <div className="bg-white/5 p-2.5 rounded-lg border border-white/5">
+                  <div className="text-[10px] text-white/40 uppercase font-bold tracking-wider">Responder</div>
+                  <div className="mt-1">
+                    <span className="text-white/40">User:</span> <code className="text-saffron">Responder</code>
+                  </div>
+                  <div>
+                    <span className="text-white/40">Pass:</span> <code className="text-saffron">respondersos</code>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </motion.div>
       </div>
